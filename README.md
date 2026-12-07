@@ -7,16 +7,14 @@ A modular fantasy worldbuilding toolkit.
 Current Artisans
 
 ✔ Name Smith
+✔ Keeper of Fate
+✔ Architect
 
 Future
 
 □ Character Smith
-
-□ Architect
-
 □ Cartographer
 
-□ Keeper of Fate
 
 © Nefarious Notions LLC, All rights reserved. No use, duplication, alteration or distribution without permission. 
 
